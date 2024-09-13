@@ -32,7 +32,10 @@
 #ifndef FORMAT_H
 #define FORMAT_H
 
-#include "donut.h"
+#include <stdint.h>
+#include <stdio.h>
+
+#include "hash.h"
 
 #ifdef __cplusplus
 extern "C" {
